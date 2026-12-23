@@ -13,9 +13,20 @@
 ![Pinia](https://img.shields.io/badge/Pinia-244477?style=flat-square)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS_4-03698A?style=flat-square&logo=tailwindcss&logoColor=white)
 
-[서비스와 백엔드](https://github.com/Team-Wego/SeolStudy-BE#readme) · [화면 구성](#화면-구성) · [팀과 기여](#팀과-기여) · [로컬 실행](#로컬-실행)
+[서비스와 백엔드](https://github.com/Team-Wego/SeolStudy-BE#readme) · [화면 구성](#화면-구성) · [서비스 화면](#서비스-화면) · [팀과 기여](#팀과-기여) · [로컬 실행](#로컬-실행)
 
 </div>
+
+## 서비스 화면
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/taehuni/taehuni/cea00671a48849a3e795a2b2222005e4bbcbe6b0/assets/seolstudy/mentor.png"><img src="https://raw.githubusercontent.com/taehuni/taehuni/cea00671a48849a3e795a2b2222005e4bbcbe6b0/assets/seolstudy/mentor.png" width="74%" alt="멘토 대시보드의 학생별 과제 진척도와 피드백 대기 목록"></a>
+  <a href="https://raw.githubusercontent.com/taehuni/taehuni/cea00671a48849a3e795a2b2222005e4bbcbe6b0/assets/seolstudy/mentee.png"><img src="https://raw.githubusercontent.com/taehuni/taehuni/cea00671a48849a3e795a2b2222005e4bbcbe6b0/assets/seolstudy/mentee.png" width="22%" alt="멘티 플래너의 필수 과제와 공부 시간표"></a>
+</p>
+
+멘티가 플래너에서 완료한 **수열의 합 연습문제**가 멘토 대시보드의 **피드백 작성 필요** 목록에 표시됩니다.
+
+<sub>왼쪽은 멘토 대시보드, 오른쪽은 멘티 플래너입니다. Vue 컴포넌트를 예시 데이터로 실행한 뒤 HTML과 CSS를 별도로 렌더링한 이미지입니다. 실제 브라우저와 일부 차이가 있을 수 있습니다.</sub>
 
 ## 화면 구성
 
